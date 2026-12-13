@@ -2,9 +2,9 @@ Welcome Friend
 =================
 
 This small module allows you to convert brown dwarf age and flux measurements to masses based on evolutionary models. Currently, the following models are supported:
- - Sonora Diamondback:[Paper](), [Data]()
- - Sonora Red Diamondback: [Paper](), [Data]()
- - Sonora Flame Skimmer: [Paper](), [Data]()
+ - Sonora Diamondback: [Paper](https://iopscience.iop.org/article/10.3847/1538-4357/ad71d5), [Data](https://zenodo.org/records/12735103)
+ - Sonora Red Diamondback: [Paper](https://iopscience.iop.org/article/10.3847/1538-4357/ae1015), [Data](https://zenodo.org/records/17343710)
+ - Sonora Flame Skimmer: [Paper](https://arxiv.org/abs/2608.06454), [Data](https://zenodo.org/records/20030439)
 
 
 Install and Quick Start
