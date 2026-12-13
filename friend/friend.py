@@ -13,7 +13,7 @@ import matplotlib.pyplot as plt
 from pyphot.svo import get_pyphot_filter
 
 # all readin functions can be found in the readin.py file
-from readin import (_read_evol_sonora_diamondback, _read_spectra_sonora_diamondback,
+from .readin import (_read_evol_sonora_diamondback, _read_spectra_sonora_diamondback,
                     _read_evol_sonora_red_diamondback, _read_evol_sonora_flame_skimmer,
                     _read_spectra_sonora_flame_skimmer)
 

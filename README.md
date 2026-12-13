@@ -7,8 +7,14 @@ This small module allows you to convert brown dwarf age and flux measurements to
  - Sonora Flame Skimmer: [Paper](), [Data]()
 
 
-Quick Start
+Install and Quick Start
 -----------
+To install this friendly module, use:
+```
+git clone https://github.com/Kiefersv/Friend.git
+cd Friend
+pip3 install -e .
+```
 
 To use this friendly module to estimate masses, here some quick examples:
 ```
